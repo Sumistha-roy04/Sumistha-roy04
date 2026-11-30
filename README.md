@@ -3,9 +3,7 @@
 <p align="center"><em>I build real-time web apps with React, TypeScript and Node.js.</em></p>
 
 <p align="center">
-  <!-- Email badge: replace YOUR_EMAIL_HERE and remove the comment markers
-  <a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  -->
+  <a href="mailto:sumistharoy45@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Sumistha-roy04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <!-- Add later: LinkedIn and portfolio badges -->
 </p>
