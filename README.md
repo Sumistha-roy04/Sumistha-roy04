@@ -1,139 +1,108 @@
-<div align="center">
-
-# Sumistha Roy
-
-**Full-stack developer · CS student at KIIT, Bhubaneswar**
-
-I build real-time web apps end to end, from the React screen to the API, the database and the pipeline that ships it.
-
-<a href="mailto:sumistharoy45@gmail.com"><img src="https://img.shields.io/badge/Email-sumistharoy45%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Open_to-internships_%26_hackathons-2ea44f?style=flat-square" alt="Open to internships and hackathons" />
-<img src="https://img.shields.io/badge/Based_in-Bhubaneswar%2C_India-0e75b6?style=flat-square" alt="Based in Bhubaneswar, India" />
-
-</div>
-
-<p align="center"><img src="assets/player-card.svg" alt="Player card: Sumistha Roy, full-stack developer, with frontend, backend and DevOps skill bars and unlocked achievements" width="100%" /></p>
-
-```ts
-const sumistha = {
-  studying:  "Computer Science @ KIIT",
-  builds:    ["video calls", "live collaboration", "marketplaces"],
-  favourite: "making things work across real networks, not just localhost",
-  rule:      "if it isn't tested and deployed, it isn't done",
-};
-```
-
----
-
-## 🎮 Quest log: pick a level and play it live
-
-Each quest is a real project you can open and use in seconds. Every flagship project keeps its **frontend**, **backend** and **DevOps** in separate folders, so each layer can be run, tested and deployed on its own.
-
-| Quest | 🎨 Frontend | 🧩 Backend | 🚢 DevOps & testing | Play |
-|---|---|---|---|---|
-| **Level 1** · [**MeetX**](https://github.com/Sumistha-roy04/MeetX)<br/><sub>Browser video meetings with screen share, chat and whiteboard</sub> | React · TypeScript · Socket.IO client | Express · Socket.IO signalling · TURN/STUN API · MongoDB · JWT + Google sign-in | Docker + docker-compose · GitHub Actions · Node test runner · Render | [![CI](https://github.com/Sumistha-roy04/MeetX/actions/workflows/ci.yml/badge.svg)](https://github.com/Sumistha-roy04/MeetX/actions/workflows/ci.yml)<br/>[▶ Play](https://meetx-frontend.onrender.com) |
-| **Level 2** · [**Marketplace_2026**](https://github.com/Sumistha-roy04/Marketplace_2026)<br/><sub>E-commerce marketplace with smart search, chat, seller and admin dashboards</sub> | React · Vite · Tailwind | Express · Mongoose · Zod · Socket.IO chat · Cloudinary · Razorpay (test) | GitHub Actions (tests, lint, build, `npm audit`) · Playwright e2e · Render | [![CI](https://github.com/Sumistha-roy04/Marketplace_2026/actions/workflows/ci.yml/badge.svg)](https://github.com/Sumistha-roy04/Marketplace_2026/actions/workflows/ci.yml)<br/>[▶ Play](https://marketplace-frontend-i4em.onrender.com) |
-| **Level 3** · [**To_Do_Collab**](https://github.com/Sumistha-roy04/To_Do_Collab)<br/><sub>Real-time team task board with workspaces and invite codes</sub> | React · TypeScript · React Router | Express · Mongoose · Socket.IO · JWT · Multer uploads | Vercel | [▶ Play](https://to-do-collab.vercel.app) |
-| **Bonus** · [**Consent-System**](https://github.com/Sumistha-roy04/Consent-System)<br/><sub>Digital medical consent for patients and doctors (CAHO hackathon)</sub> | HTML · CSS · JavaScript | Browser storage | GitHub Pages | |
-| **Bonus** · [**Expense Tracker**](https://github.com/Sumistha-roy04/expense-tracker-app)<br/><sub>Installable offline expense tracker</sub> | HTML · CSS · JavaScript (PWA) | Service worker + local storage | GitHub Pages | [▶ Play](https://sumistha-roy04.github.io/expense-tracker-app/) |
-
----
-
-## 🐉 Boss fights
-
-The hardest bugs and designs I beat, and how.
-
-<details>
-<summary><b>Boss 1 · MeetX: calls that died across networks</b></summary>
-<br/>
-
-```mermaid
-flowchart LR
-    A["👩 Browser A<br/>React + TS"] <-->|"Socket.IO: join, offer, answer"| S["🧩 Express + Socket.IO<br/>signalling server"]
-    B["👨 Browser B<br/>React + TS"] <-->|"Socket.IO"| S
-    S -->|"GET /api/ice-servers"| T["🛰️ TURN / STUN<br/>credentials"]
-    S --- D[("🍃 MongoDB<br/>users, meetings")]
-    A <==>|"WebRTC media, peer to peer or via TURN"| B
-```
-
-The hard part was calls failing between different networks. The old public TURN servers were dead, so calls only worked on the same Wi-Fi. I moved TURN credentials to a backend endpoint fed by environment variables, so calls now relay when a direct peer connection isn't possible.
-
-</details>
-
-<details>
-<summary><b>Boss 2 · Marketplace_2026: turning plain English into search filters</b></summary>
-<br/>
-
-```mermaid
-flowchart LR
-    U["🛍️ Shopper<br/>“red iphone under 40k”"] --> F["🎨 React + Tailwind"]
-    F --> P["🧠 Smart search<br/>rule-based query parser"]
-    P -->|"category, brand, colour, max price"| API["🧩 Express API<br/>Zod-validated filters"]
-    API --> M[("🍃 MongoDB<br/>text index + pagination")]
-    API -.-> C["☁️ Cloudinary images"]
-    F <-->|"Socket.IO"| CH["💬 Buyer-seller chat"]
-```
-
-Plain-English searches are turned into structured filters with no paid API needed, and an LLM can be plugged in as an optional upgrade. Each feature shipped as its own pull request with tests.
-
-</details>
-
----
-
-## 📜 Patch notes
-
-| When | What I shipped |
-|---|---|
-| Dec 2026 | **Marketplace_2026**: server-side pagination, synced cart, seller dashboard, admin panel, live chat, Razorpay test checkout, smart search, Playwright e2e and a new design system |
-| Nov 2026 | **MeetX**: fixed cross-network calls (TURN), Google sign-in, redesigned dashboard and meeting room, CI with backend tests, Docker setup |
-| 2025 | **Consent-System** for the CAHO hackathon and an offline **Expense Tracker** PWA |
-
----
-
-## 🎒 Inventory
-
-**Frontend gear** &nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend gear** &nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-**DevOps & testing gear** &nbsp;
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
----
-
-## 🌿 Daily grind
+<h1 align="center">Hi 👋, I'm Sumistha Roy</h1>
+<h3 align="center">CS student at KIIT · Full-stack developer (React, TypeScript, Node.js)</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sumistha-roy04&theme=react-dark&hide_border=true&area=true" alt="Contribution activity graph" />
+  <a href="https://github.com/Sumistha-roy04">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=I+build+real-time+web+apps;WebRTC+%7C+Socket.IO+%7C+REST+APIs;Tested+with+Node+test+runner+%2B+Playwright;Shipped+with+Docker+%2B+GitHub+Actions" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:sumistharoy45@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Sumistha-roy04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Sumistha-roy04&style=for-the-badge&color=0e75b6&label=Profile+views" alt="Profile views" />
+  <!-- Add later: LinkedIn and portfolio badges -->
+</p>
+
+<p align="center">
+  <img src="assets/bug-squash.svg" alt="Bug Squash: a debugger bot sweeps my contribution graph and squashes a bug on every day I coded" />
+</p>
+<p align="center"><sub>🐞 <b>Bug Squash</b> is a mini game I wrote (<a href="scripts/bug-squash.mjs">scripts/bug-squash.mjs</a>). It reads my contribution graph and redraws it every day with GitHub Actions.</sub></p>
+
+---
+
+### 👩‍💻 About me
+
+I'm a Computer Science student at **KIIT, Bhubaneswar** who likes building things end to end: the UI, the API behind it, and the pipeline that ships it.
+I care about apps that work across real networks and real users, so my projects come with tests, CI and live deployments, not just a screenshot.
+
+---
+
+### 🚀 Currently working on
+- 🎥 **MeetX**: hardening WebRTC calls across networks (TURN servers, reconnects) and adding host controls
+- 🛒 **Marketplace_2026**: AI smart search, seller dashboard and Razorpay checkout, covered by API and Playwright tests
+- ⚙️ Moving every project to Docker + GitHub Actions CI
+
+### ⚡ What I bring to a team
+- ✔ **Full-stack ownership**: React front end, Express API, MongoDB schema, deployment
+- ✔ **Real-time systems**: WebRTC signalling, Socket.IO rooms, live presence and chat
+- ✔ **Tests that run in CI**: unit, API and end-to-end tests on every push
+- ✔ **Security basics by default**: JWT auth, rate limiting, input validation with Zod
+- ✔ **Ship it**: every flagship project has a live demo
+
+### 🌱 Currently learning
+- System design and scaling real-time apps
+- Cloud deployment, containers and CI/CD pipelines
+- Integrating LLM APIs into products safely
+
+### 💬 Ask me about
+React · TypeScript · Node.js/Express · MongoDB · WebRTC · Socket.IO · REST API design · Testing with Playwright
+
+---
+
+### 🛠️ My skill set
+
+<table>
+  <tr>
+    <th width="33%">🎨 Frontend</th>
+    <th width="33%">🧩 Backend</th>
+    <th width="33%">🚢 DevOps &amp; Tools</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,vite&perline=4" alt="Frontend skills" /><br/>
+      <sub>React · TypeScript · JavaScript · HTML · CSS · Tailwind · Vite</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python,c,postman&perline=4" alt="Backend skills" /><br/>
+      <sub>Node.js · Express · MongoDB/Mongoose · Socket.IO · WebRTC · JWT · Zod · Python · C</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vercel,linux,vscode&perline=4" alt="DevOps skills" /><br/>
+      <sub>Docker · GitHub Actions · Git · Render · Vercel · GitHub Pages · Playwright</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏗️ How my projects are built
+
+Each flagship project keeps its **frontend**, **backend** and **DevOps** in separate folders with their own setup, so each layer can be run, tested and deployed on its own.
+
+| Project | 🎨 Frontend | 🧩 Backend | 🚢 DevOps & testing | Demo |
+|---|---|---|---|---|
+| [**MeetX**](https://github.com/Sumistha-roy04/MeetX)<br/><sub>Browser video meetings with screen share, chat and whiteboard</sub> | React · TypeScript · Socket.IO client | Express · Socket.IO signalling · WebRTC TURN/STUN API · MongoDB · JWT + Google sign-in | Dockerfiles + docker-compose · GitHub Actions CI · Node test runner · Render | [Live](https://meetx-frontend.onrender.com) |
+| [**Marketplace_2026**](https://github.com/Sumistha-roy04/Marketplace_2026)<br/><sub>E-commerce marketplace with AI smart search, chat and payments</sub> | React · Vite · Tailwind | Express · Mongoose · Zod · Razorpay · Cloudinary · Claude API search · Socket.IO chat | GitHub Actions (tests, lint, build, `npm audit`) · Playwright e2e · Render | [Live](https://marketplace-frontend-i4em.onrender.com) |
+| [**To_Do_Collab**](https://github.com/Sumistha-roy04/To_Do_Collab)<br/><sub>Real-time team task board with workspaces and invite codes</sub> | React · TypeScript · React Router | Express · Mongoose · Socket.IO · JWT · Multer uploads | Vercel (frontend) | [Live](https://to-do-collab.vercel.app) |
+| [**Consent-System**](https://github.com/Sumistha-roy04/Consent-System)<br/><sub>Digital medical consent for patients and doctors (CAHO hackathon)</sub> | HTML · CSS · JavaScript | Browser storage | GitHub Pages | |
+| [**Expense Tracker**](https://github.com/Sumistha-roy04/expense-tracker-app)<br/><sub>Installable offline expense tracker</sub> | HTML · CSS · JavaScript (PWA) | Service worker + local storage | GitHub Pages | [Live](https://sumistha-roy04.github.io/expense-tracker-app/) |
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sumistha-roy04&theme=github_dark" alt="Profile details" />
+</p>
+<p align="center">
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Sumistha-roy04&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sumistha-roy04&theme=github_dark" alt="Repos per language" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Sumistha-roy04&theme=github_dark" alt="Most commit language" />
 </p>
 
 ---
 
-<div align="center">
-
-**🕹️ Player 2 wanted:** internships, hackathon teams and open-source collaborations.<br/>
-Write to me at [sumistharoy45@gmail.com](mailto:sumistharoy45@gmail.com).
-
-</div>
+### 📫 Connect with me
+- 📬 Email: [sumistharoy45@gmail.com](mailto:sumistharoy45@gmail.com)
+- 💼 Open to **internships, hackathons and open-source collaboration**
