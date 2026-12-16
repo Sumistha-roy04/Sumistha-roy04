@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-labelledby="t d">
+  <title id="t">Player card: Sumistha Roy, full-stack developer</title>
+  <desc id="d">A retro game character card with skill bars for frontend, backend and DevOps, and unlocked achievements: 108 tests passing, 4 live apps, CI on every push, cross-network video calls.</desc>
+  <style>
+    text { font-family: "Courier New", Consolas, monospace; fill: #e6edf3; }
+    .dim { fill: #8b949e; }
+    .title { font-size: 22px; font-weight: 700; letter-spacing: 2px; }
+    .small { font-size: 13px; }
+    .label { font-size: 14px; font-weight: 700; letter-spacing: 1px; }
+    .lvl { font-size: 13px; font-weight: 700; fill: #0d1117; }
+    .bar { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: fill 1.6s cubic-bezier(.2,.8,.2,1) forwards; }
+    .b2 { animation-delay: .4s; } .b3 { animation-delay: .8s; }
+    @keyframes fill { to { transform: scaleX(1); } }
+    .ach { opacity: 0; animation: pop .45s ease-out forwards; }
+    .a1 { animation-delay: 1.6s; } .a2 { animation-delay: 2.1s; } .a3 { animation-delay: 2.6s; } .a4 { animation-delay: 3.1s; }
+    @keyframes pop { 0% { opacity: 0; transform: translateY(8px); } 100% { opacity: 1; transform: translateY(0); } }
+    .blink { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .float { animation: float 2.4s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    .xp { transform-box: fill-box; transform-origin: left center; animation: xp 6s linear infinite; }
+    @keyframes xp { 0% { transform: scaleX(.05); } 90% { transform: scaleX(1); } 100% { transform: scaleX(1); } }
+  </style>
+
+  <rect x="2" y="2" width="856" height="326" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="2" y="2" width="856" height="40" rx="14" fill="#161b22"/>
+  <rect x="2" y="28" width="856" height="14" fill="#161b22"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
+  <text x="430" y="27" text-anchor="middle" class="small dim">player-1.sav</text>
+
+  <!-- pixel avatar: a developer at a laptop -->
+  <g transform="translate(40,70)"><g class="float">
+    <g fill="#f2c9a0">
+      <rect x="40" y="20" width="40" height="40"/>
+    </g>
+    <g fill="#3b2314">
+      <rect x="32" y="8" width="56" height="16"/><rect x="32" y="24" width="8" height="44"/><rect x="80" y="24" width="8" height="44"/>
+    </g>
+    <g fill="#0d1117"><rect x="50" y="34" width="6" height="6"/><rect x="64" y="34" width="6" height="6"/></g>
+    <rect x="54" y="48" width="12" height="4" fill="#d9776f"/>
+    <rect x="36" y="64" width="48" height="36" fill="#7c3aed"/>
+    <rect x="14" y="98" width="92" height="8" fill="#30363d"/>
+    <rect x="22" y="70" width="76" height="30" rx="2" fill="#21262d" stroke="#58a6ff" stroke-width="2"/>
+    <text x="30" y="90" style="font-size:13px;fill:#3fb950">&gt;_</text>
+    <rect x="50" y="81" width="8" height="12" fill="#3fb950" class="blink"/>
+  </g></g>
+  <text x="100" y="210" text-anchor="middle" class="small dim">COFFEE</text>
+  <rect x="40" y="218" width="120" height="10" rx="3" fill="#21262d"/>
+  <rect x="40" y="218" width="120" height="10" rx="3" fill="#f85149"/>
+  <text x="100" y="250" text-anchor="middle" class="small dim">XP to next level</text>
+  <rect x="40" y="258" width="120" height="10" rx="3" fill="#21262d"/>
+  <rect x="40" y="258" width="120" height="10" rx="3" fill="#d29922" class="xp"/>
+
+  <!-- identity -->
+  <text x="200" y="78" class="title">SUMISTHA ROY</text>
+  <rect x="404" y="60" width="86" height="22" rx="4" fill="#3fb950"/>
+  <text x="447" y="76" text-anchor="middle" class="lvl">● ONLINE</text>
+  <text x="200" y="102" class="small dim">CLASS Full-Stack Dev · GUILD KIIT</text>
+
+  <!-- stat bars -->
+  <text x="200" y="140" class="label" fill="#79c0ff" style="fill:#79c0ff">FRONTEND</text>
+  <text x="310" y="140" class="small dim">React · TS · Tailwind</text>
+  <rect x="200" y="148" width="300" height="12" rx="3" fill="#21262d"/>
+  <rect x="200" y="148" width="255" height="12" rx="3" fill="#58a6ff" class="bar"/>
+
+  <text x="200" y="186" class="label" style="fill:#7ee787">BACKEND</text>
+  <text x="310" y="186" class="small dim">Node · Mongo · Socket.IO</text>
+  <rect x="200" y="194" width="300" height="12" rx="3" fill="#21262d"/>
+  <rect x="200" y="194" width="240" height="12" rx="3" fill="#3fb950" class="bar b2"/>
+
+  <text x="200" y="232" class="label" style="fill:#d2a8ff">DEVOPS</text>
+  <text x="310" y="232" class="small dim">Docker · CI · Playwright</text>
+  <rect x="200" y="240" width="300" height="12" rx="3" fill="#21262d"/>
+  <rect x="200" y="240" width="195" height="12" rx="3" fill="#a371f7" class="bar b3"/>
+
+  <!-- achievements -->
+  <text x="540" y="78" class="label" style="fill:#d29922">ACHIEVEMENTS UNLOCKED</text>
+  <g class="ach a1"><rect x="540" y="92" width="290" height="36" rx="6" fill="#161b22" stroke="#d29922"/>
+    <text x="556" y="115" class="small">★  108 automated tests passing</text></g>
+  <g class="ach a2"><rect x="540" y="136" width="290" height="36" rx="6" fill="#161b22" stroke="#d29922"/>
+    <text x="556" y="159" class="small">★  4 apps live on the web</text></g>
+  <g class="ach a3"><rect x="540" y="180" width="290" height="36" rx="6" fill="#161b22" stroke="#d29922"/>
+    <text x="556" y="203" class="small">★  CI runs on every push</text></g>
+  <g class="ach a4"><rect x="540" y="224" width="290" height="36" rx="6" fill="#161b22" stroke="#d29922"/>
+    <text x="556" y="247" class="small">★  Video calls across any network</text></g>
+
+  <text x="430" y="306" text-anchor="middle" class="label blink" style="fill:#3fb950">▶ PRESS START: pick a quest below and play it live</text>
+</svg>
