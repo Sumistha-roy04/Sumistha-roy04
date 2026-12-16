@@ -6,7 +6,8 @@
 //   GITHUB_TOKEN=... node scripts/bug-squash.mjs <username> <output.svg>
 //   node scripts/bug-squash.mjs --sample <output.svg>   (offline preview)
 
-import { writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
+import { dirname } from "node:path";
 
 const CELL = 12;
 const GAP = 3;
@@ -154,5 +155,6 @@ const [arg, out = "assets/bug-squash.svg"] = process.argv.slice(2);
 const data = arg === "--sample"
   ? sampleCalendar()
   : await fetchCalendar(arg, process.env.GITHUB_TOKEN);
+mkdirSync(dirname(out), { recursive: true });
 writeFileSync(out, render(data));
 console.log(`Wrote ${out}: ${data.total} contributions`);
