@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="855" height="221" viewBox="0 0 855 221" role="img" aria-labelledby="t d">
 <title id="t">Bug Squash: my contribution graph as a game</title>
-<desc id="d">A debugger bot sweeps through the last year and squashes a bug on each of 42 days with contributions, turning them green. 476 contributions in total.</desc>
+<desc id="d">A debugger bot sweeps through the last year and squashes a bug on each of 43 days with contributions, turning them green. 587 contributions in total.</desc>
 <style>
 text{font-family:"Courier New",Consolas,monospace;fill:#e6edf3}
 .dim{fill:#8b949e}
@@ -248,12 +248,12 @@ text{font-family:"Courier New",Consolas,monospace;fill:#e6edf3}
 <rect x="330" y="160" width="12" height="12" rx="2.5" fill="#161b22"/>
 <rect x="345" y="70" width="12" height="12" rx="2.5" fill="#161b22"/>
 <rect x="345" y="85" width="12" height="12" rx="2.5" fill="#161b22"/>
-<rect class="c21" style="--f:#0e4429" x="345" y="100" width="12" height="12" rx="2.5" fill="#161b22"/>
+<rect class="c21" style="--f:#006d32" x="345" y="100" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b21" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="351" cy="106.5" rx="3" ry="3.6"/><circle cx="351" cy="102.4" r="1.6"/><path d="M348 105h-2M354 105h2M348 108h-2M354 108h2" fill="none"/></g></g>
 <rect class="c21" style="--f:#006d32" x="345" y="115" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b21" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="351" cy="121.5" rx="3" ry="3.6"/><circle cx="351" cy="117.4" r="1.6"/><path d="M348 120h-2M354 120h2M348 123h-2M354 123h2" fill="none"/></g></g>
 <rect x="345" y="130" width="12" height="12" rx="2.5" fill="#161b22"/>
-<rect class="c21" style="--f:#006d32" x="345" y="145" width="12" height="12" rx="2.5" fill="#161b22"/>
+<rect class="c21" style="--f:#26a641" x="345" y="145" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b21" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="351" cy="151.5" rx="3" ry="3.6"/><circle cx="351" cy="147.4" r="1.6"/><path d="M348 150h-2M354 150h2M348 153h-2M354 153h2" fill="none"/></g></g>
 <rect class="c21" style="--f:#0e4429" x="345" y="160" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b21" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="351" cy="166.5" rx="3" ry="3.6"/><circle cx="351" cy="162.4" r="1.6"/><path d="M348 165h-2M354 165h2M348 168h-2M354 168h2" fill="none"/></g></g>
@@ -463,7 +463,7 @@ text{font-family:"Courier New",Consolas,monospace;fill:#e6edf3}
 <rect x="780" y="70" width="12" height="12" rx="2.5" fill="#161b22"/>
 <rect class="c50" style="--f:#39d353" x="780" y="85" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b50" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="786" cy="91.5" rx="3" ry="3.6"/><circle cx="786" cy="87.4" r="1.6"/><path d="M783 90h-2M789 90h2M783 93h-2M789 93h2" fill="none"/></g></g>
-<rect class="c50" style="--f:#006d32" x="780" y="100" width="12" height="12" rx="2.5" fill="#161b22"/>
+<rect class="c50" style="--f:#39d353" x="780" y="100" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b50" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="786" cy="106.5" rx="3" ry="3.6"/><circle cx="786" cy="102.4" r="1.6"/><path d="M783 105h-2M789 105h2M783 108h-2M789 108h2" fill="none"/></g></g>
 <rect class="c50" style="--f:#39d353" x="780" y="115" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b50" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="786" cy="121.5" rx="3" ry="3.6"/><circle cx="786" cy="117.4" r="1.6"/><path d="M783 120h-2M789 120h2M783 123h-2M789 123h2" fill="none"/></g></g>
@@ -485,8 +485,10 @@ text{font-family:"Courier New",Consolas,monospace;fill:#e6edf3}
 <rect x="810" y="100" width="12" height="12" rx="2.5" fill="#161b22"/>
 <rect class="c52" style="--f:#39d353" x="810" y="115" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b52" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="816" cy="121.5" rx="3" ry="3.6"/><circle cx="816" cy="117.4" r="1.6"/><path d="M813 120h-2M819 120h2M813 123h-2M819 123h2" fill="none"/></g></g>
-<rect x="810" y="130" width="12" height="12" rx="2.5" fill="#161b22"/>
-<text x="30" y="203" font-size="13" class="hunt">debugging my year... 42 bugs to squash</text>
-<text x="30" y="203" font-size="13" class="done" style="fill:#3fb950">all 42 bugs squashed · 476 contributions in the last year</text>
+<rect class="c52" style="--f:#006d32" x="810" y="130" width="12" height="12" rx="2.5" fill="#161b22"/>
+<g class="b52" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="816" cy="136.5" rx="3" ry="3.6"/><circle cx="816" cy="132.4" r="1.6"/><path d="M813 135h-2M819 135h2M813 138h-2M819 138h2" fill="none"/></g></g>
+<rect x="810" y="145" width="12" height="12" rx="2.5" fill="#161b22"/>
+<text x="30" y="203" font-size="13" class="hunt">debugging my year... 43 bugs to squash</text>
+<text x="30" y="203" font-size="13" class="done" style="fill:#3fb950">all 43 bugs squashed · 587 contributions in the last year</text>
 <text x="825" y="203" font-size="11" text-anchor="end" class="dim">bug-squash.mjs</text>
 </svg>
