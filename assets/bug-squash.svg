@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="855" height="221" viewBox="0 0 855 221" role="img" aria-labelledby="t d">
 <title id="t">Bug Squash: my contribution graph as a game</title>
-<desc id="d">A debugger bot sweeps through the last year and squashes a bug on each of 43 days with contributions, turning them green. 587 contributions in total.</desc>
+<desc id="d">A debugger bot sweeps through the last year and squashes a bug on each of 44 days with contributions, turning them green. 600 contributions in total.</desc>
 <style>
 text{font-family:"Courier New",Consolas,monospace;fill:#e6edf3}
 .dim{fill:#8b949e}
@@ -487,8 +487,10 @@ text{font-family:"Courier New",Consolas,monospace;fill:#e6edf3}
 <g class="b52" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="816" cy="121.5" rx="3" ry="3.6"/><circle cx="816" cy="117.4" r="1.6"/><path d="M813 120h-2M819 120h2M813 123h-2M819 123h2" fill="none"/></g></g>
 <rect class="c52" style="--f:#006d32" x="810" y="130" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b52" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="816" cy="136.5" rx="3" ry="3.6"/><circle cx="816" cy="132.4" r="1.6"/><path d="M813 135h-2M819 135h2M813 138h-2M819 138h2" fill="none"/></g></g>
-<rect x="810" y="145" width="12" height="12" rx="2.5" fill="#161b22"/>
-<text x="30" y="203" font-size="13" class="hunt">debugging my year... 43 bugs to squash</text>
-<text x="30" y="203" font-size="13" class="done" style="fill:#3fb950">all 43 bugs squashed · 587 contributions in the last year</text>
+<rect class="c52" style="--f:#006d32" x="810" y="145" width="12" height="12" rx="2.5" fill="#161b22"/>
+<g class="b52" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="816" cy="151.5" rx="3" ry="3.6"/><circle cx="816" cy="147.4" r="1.6"/><path d="M813 150h-2M819 150h2M813 153h-2M819 153h2" fill="none"/></g></g>
+<rect x="810" y="160" width="12" height="12" rx="2.5" fill="#161b22"/>
+<text x="30" y="203" font-size="13" class="hunt">debugging my year... 44 bugs to squash</text>
+<text x="30" y="203" font-size="13" class="done" style="fill:#3fb950">all 44 bugs squashed · 600 contributions in the last year</text>
 <text x="825" y="203" font-size="11" text-anchor="end" class="dim">bug-squash.mjs</text>
 </svg>
