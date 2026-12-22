@@ -486,6 +486,7 @@ text{font-family:"Courier New",Consolas,monospace;fill:#e6edf3}
 <rect class="c52" style="--f:#0e4429" x="810" y="70" width="12" height="12" rx="2.5" fill="#161b22"/>
 <g class="b52" style="transform-box:fill-box;transform-origin:center"><g class="bug" fill="#f85149" stroke="#f85149" stroke-width="1"><ellipse cx="816" cy="76.5" rx="3" ry="3.6"/><circle cx="816" cy="72.4" r="1.6"/><path d="M813 75h-2M819 75h2M813 78h-2M819 78h2" fill="none"/></g></g>
 <rect x="810" y="85" width="12" height="12" rx="2.5" fill="#161b22"/>
+<rect x="810" y="100" width="12" height="12" rx="2.5" fill="#161b22"/>
 <text x="30" y="203" font-size="13" class="hunt">debugging my year... 45 bugs to squash</text>
 <text x="30" y="203" font-size="13" class="done" style="fill:#3fb950">all 45 bugs squashed · 602 contributions in the last year</text>
 <text x="825" y="203" font-size="11" text-anchor="end" class="dim">bug-squash.mjs</text>
